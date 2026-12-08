@@ -66,7 +66,7 @@ h1 span { display: block; max-width: 620px; margin-top: 19px; color: var(--green
 .section-heading { max-width: 730px; margin-bottom: 45px; }
 .section-heading h2 { margin-bottom: 16px; font-size: 52px; line-height: 1.05; }
 .section-heading > p:last-child { max-width: 610px; margin-bottom: 0; color: var(--muted); }
-.research-grid { display: grid; grid-template-columns: repeat(3, 1fr); border-top: 1px solid #aeb1a6; border-bottom: 1px solid #aeb1a6; }
+.research-grid { display: grid; grid-template-columns: repeat(2, 1fr); border-top: 1px solid #aeb1a6; border-bottom: 1px solid #aeb1a6; }
 .research-card { position: relative; min-height: 280px; padding: 24px 24px 25px; border-right: 1px solid #aeb1a6; }
 .research-card:first-child { padding-left: 0; }
 .research-card:last-child { border-right: 0; }
